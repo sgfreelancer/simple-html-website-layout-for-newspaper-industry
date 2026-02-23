@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Global News - Newspaper Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #111;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .breaking-news {
+            background-color: red;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .main-news {
+            flex: 70%;
+            padding: 15px;
+        }
+
+        .sidebar {
+            flex: 30%;
+            padding: 15px;
+            background-color: #fff;
+        }
+
+        .news-card {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        .news-card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media(max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Global News</h1>
+    <p>Your Trusted Daily Newspaper</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Politics</a>
+    <a href="#">Business</a>
+    <a href="#">Technology</a>
+    <a href="#">Sports</a>
+    <a href="#">Entertainment</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="breaking-news">
+    BREAKING NEWS: Major global event happening now!
+</div>
+
+<div class="container">
+
+    <div class="main-news">
+
+        <div class="news-card">
+            <img src="https://via.placeholder.com/600x300">
+            <h2>Top Headline News Title</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Read full story...</p>
+        </div>
+
+        <div class="news-card">
+            <img src="https://via.placeholder.com/600x300">
+            <h2>Technology News Update</h2>
+            <p>Latest technology trends and updates from around the world...</p>
+        </div>
+
+        <div class="news-card">
+            <img src="https://via.placeholder.com/600x300">
+            <h2>Sports News Update</h2>
+            <p>Latest sports highlights, scores, and analysis...</p>
+        </div>
+
+    </div>
+
+    <div class="sidebar">
+
+        <h3>Latest News</h3>
+        <ul>
+            <li>Breaking political update</li>
+            <li>Stock market rises</li>
+            <li>New tech innovation</li>
+            <li>Sports championship results</li>
+        </ul>
+
+        <h3>Categories</h3>
+        <ul>
+            <li>Politics</li>
+            <li>Business</li>
+            <li>Technology</li>
+            <li>Health</li>
+            <li>World</li>
+        </ul>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Global News | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
